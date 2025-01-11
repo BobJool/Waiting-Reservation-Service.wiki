@@ -1,5 +1,5 @@
-# COMMIT
-## Message
+## COMMIT
+### Message
 
 ```java
 [{도메인}] {tag}: {작업 사항} #{이슈번호}
@@ -9,7 +9,7 @@
 - [User, Gateway] feat: 로그인 기능 구현 #3
 ```
 
-## Tag
+### Tag
 
 ```java
 - feat : 새로운 기능 추가
@@ -22,7 +22,7 @@
 
 <br>
 
-# BRANCH
+## BRANCH
 
 ```java
 main
@@ -36,8 +36,8 @@ release
 
 <br>
 
-# ISSUE
-## Template
+## ISSUE
+### Template
 
 ```java
 ---
@@ -56,13 +56,13 @@ assignees: strongcookdas
 - [ ] 할일2
 ```
 
-## Labels
+### Labels
 [[/resources/images/250111-git-label.png]]
 
 <br>
 
-# PULL REQUEST
-## Template
+## PULL REQUEST
+### Template
 
 ```java
 ### PR 타입
@@ -80,7 +80,7 @@ assignees: strongcookdas
 - 리뷰받고 싶은 부분에 대해 작성
 ```
 
-## Ruleset
+### Ruleset
 [[/resources/images/250111-git-ruleset.png]]
 
 - 2명 이상 참여자의 승인 필요
