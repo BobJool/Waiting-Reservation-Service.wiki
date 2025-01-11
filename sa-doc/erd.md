@@ -1,1 +1,1 @@
-![erd](../resources/images/250111-erd.png)
+[[/resources/images/250111-erd.png|erd-image]]
