@@ -1,4 +1,4 @@
-## 📋 팀 컨벤션
+### 📋 팀 컨벤션
 
 <details>
 <summary><b>코드 구조</b></summary>
