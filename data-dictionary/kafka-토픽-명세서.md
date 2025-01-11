@@ -5,7 +5,7 @@
 
 <br>
 
-[[/resources/images/250111-kafka-흐름도.png|kafka-흐름도]]
+[[/resources/images/250111-kafka-flow.png|kafka-flow-image]]
 
 <br>
 
