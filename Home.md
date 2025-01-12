@@ -1,6 +1,6 @@
 # BobJool: 밥줄 
 ### 레스토랑 예약 및 웨이팅 서비스
-<img src="/resources/images/250112-bobjool-logo.png"  width="400" height="400"/>
+<img src="../../resources/images/250112-bobjool-logo.png"  width="400" height="400"/>
 
 <br>
 
