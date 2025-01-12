@@ -31,6 +31,6 @@
 
 ## 🏆 발표
 - [중간 발표회](https://curious-chance-b88.notion.site/BobJool-177133b141d68006972cef1331fc328c?pvs=4)
-- [최종 발표회]()
+- 최종 발표회
 
 <br>
