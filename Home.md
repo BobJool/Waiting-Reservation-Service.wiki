@@ -2,7 +2,7 @@
 
 ### Spring Java 심화 부트캠프
 
-[[/resources/images/250112-sparta-white.png]]
+[[/resources/images/250112-sparta-background.png]]
 
 
 | 일정 | 기간 |
