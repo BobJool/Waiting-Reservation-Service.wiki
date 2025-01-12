@@ -1,5 +1,6 @@
-# 밥줄: 레스토랑 예약 및 웨이팅 서비스
-[[/resources/images/250112-bobjool-logo.png]]
+# BobJool: 밥줄 
+## 레스토랑 예약 및 웨이팅 서비스
+[[/resources/images/250112-bobjool-logo.png]]{: width="20%" height="20%"}
 
 <br>
 
