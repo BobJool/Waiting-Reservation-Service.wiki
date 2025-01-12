@@ -6,22 +6,22 @@
 
 ## 기술 스택
 ### 주요 기술
-- Spring Boot
+- **Spring Boot**
   - JPA
   - Validation
   - Actuator
   - Security + JWT
   - Redis
-- Spring Cloud
+- **Spring Cloud**
   - Eureka Server
   - Eureka Client
   - API Gateway
   - Config Server
   - OpenFeign
-- PostgreSQL
-- Redis: 데이터 캐싱 및 분산 락
-- QueryDSL: 동적 쿼리 생성
-- Apache Kafka: 메시지 브로커
+- **PostgreSQL**
+- **Redis**: 데이터 캐싱 및 분산 락
+- **QueryDSL**: 동적 쿼리 생성
+- **Apache Kafka**: 메시지 브로커
 
 ### DevOps
 - **Docker Compose**: 서비스 컨테이너화 및 환경 구성
@@ -34,7 +34,7 @@
 - **Gson**: JSON 파싱 및 직렬화
 - **Jackson**: JSON 처리 및 Java 8 LocalDateTime 지원
 
-<br>
+---
 
 ## 팀원 소개
 | 조해성 | 양지수 | 정광호 | 강희진 | 서연주 |
@@ -46,10 +46,9 @@
 ---
 
 ## Spring Java 심화 부트캠프
-### 실무 기반 대용량 트래픽 처리 프로젝트
-
 [[/resources/images/250112-sparta-background.png]]
 
+### 실무 기반 대용량 트래픽 처리 프로젝트
 
 | 일정 | 기간 |
 | --- | --- |
