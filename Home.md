@@ -1,9 +1,11 @@
 # 실무 기반 대용량 트래픽 처리 프로젝트
 
-### Spring Java 심화 부트캠프
+## Spring Java 심화 부트캠프
 
 [[/resources/images/250112-sparta-background.png]]
 
+
+### 최종 프로젝트
 
 | 일정 | 기간 |
 | --- | --- |
