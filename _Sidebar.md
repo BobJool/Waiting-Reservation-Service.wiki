@@ -4,9 +4,9 @@
 - [생성 패턴](생성-패턴)
 - [DTO](DTO)
 - API 엔드포인트
-- [Git](Git-Convention)
-- 커스텀 예외 클래스
-
+- [Git](Git-Convention) 
+- [커스텀 예외 클래스](Exception)
+- 권한 관리
 
 ## 🏗️ 시스템 아키텍처
 - [요구사항 명세서](요구사항-명세서)
