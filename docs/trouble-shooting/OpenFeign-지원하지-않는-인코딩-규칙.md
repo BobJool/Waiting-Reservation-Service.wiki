@@ -1,5 +1,3 @@
-# 트러블 슈팅
-
 # 문제 상황
 
 Slack API를 사용해 이메일로 유저 정보를 조회하려고 했지만, `{"ok":false,"error":"invalid_auth"}` 응답이 돌아왔다. OpenFeign을 이용한 HTTP 통신을 구현했으나, IntellJ `.http` 테스트에서 문제가 없었음에도 불구하고 발생한 문제였다.
