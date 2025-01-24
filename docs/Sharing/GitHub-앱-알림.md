@@ -7,12 +7,15 @@
 1. 하단 바의 프로필 탭 이동
 
 [[/resources/images/20250124-GitHub-app-noti-2.png]]
+
 2. 우측 상단 설정(톱니바퀴) 이동
 
 [[/resources/images/20250124-GitHub-app-noti-3.png]]
+
 3. 알림 이동
 
 [[/resources/images/20250124-GitHub-app-noti-4.png]]
+
 4. PR 검토 + 원하는 유형 체크
 
 ---
