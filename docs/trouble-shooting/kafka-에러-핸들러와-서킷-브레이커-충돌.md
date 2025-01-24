@@ -167,7 +167,7 @@ resilience4j:
 
 ```
 
-[[/resources/images/20250124-kafka-Resilience4jOPEN_CLOSED.png]]
+[[/resources/images/20250124-kafka-Resilience4j-OPEN_CLOSED.png]]
 
 [[/resources/images/20250124-kafka-Resilience4j-OPEN_OPEN.png]]
 
