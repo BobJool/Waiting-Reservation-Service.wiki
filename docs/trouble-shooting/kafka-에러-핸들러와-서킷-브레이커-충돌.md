@@ -179,6 +179,7 @@ resilience4j:
     configs:
       default:
 	      permittedNumberOfCallsInHalfOpenState: 3  # Half-open 상태에서 최대 호출 수
+
 ```
 
 [[/resources/images/20250124-kafka-Resilience4j-HALF_OPEN_OPEN.png]]
