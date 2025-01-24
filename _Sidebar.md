@@ -19,7 +19,7 @@
 ## 📚 데이터 사전
 - [데이터베이스](테이블-명세서)
 - [Kafka 토픽](kafka-토픽)
-- [Redis Key](Redis key)
+- [Redis Key](Redis-key)
 
 ## 📈 성능 부하 테스트
 - [웨이팅 성능 부하 테스트](웨이팅-테스트)
