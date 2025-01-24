@@ -15,6 +15,11 @@
 - [시스템구조도](시스템-구조도)
 - [인프라 설계도](인프라-설계도)
 
+## ⚙️ 인프라 아키텍처
+
+
+## 🤝 Sharing
+- [Git Hub 앱 알림](GitHub-앱-알림)
 
 ## 📚 데이터 사전
 - [데이터베이스](테이블-명세서)
@@ -32,6 +37,6 @@
 
 ## 🏆 발표
 - [중간 발표회](https://curious-chance-b88.notion.site/BobJool-177133b141d68006972cef1331fc328c?pvs=4)
-- 최종 발표회
+- [최종 발표회](https://teamsparta.notion.site/BOBJOOL-c5101bc715c24a7a91a6e881b381f51e)
 
 <br>
