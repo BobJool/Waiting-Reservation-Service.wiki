@@ -23,6 +23,7 @@
 - [api와 implement 차이](api와-implementation-차이)
 - [테스트시 카프카 동작 안하게 하기](테스트시-카프카-동작-안하게-하기)
 - [테스트시 레디스 동작 안하게 하기](테스트시-레디스-동작-안하게-하기)
+- [config-server 사용시 application-test.yml](config-server-사용시-application-test.yml)
 
 ## 📚 데이터 사전
 - [데이터베이스](테이블-명세서)
