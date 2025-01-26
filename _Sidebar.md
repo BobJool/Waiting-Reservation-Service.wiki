@@ -31,7 +31,7 @@
 - [모니터링 yml & 도커컴포즈](모니터링-yml-with-도커컴포즈)
 - [알림 흐름도](알림-흐름도)
 - [MSA 환경에서 협업을 위해 우리가 약속한 것](MSA-환경에서-협업을-위해-우리가-약속한-것)
-- [Config Server 설정](Config-Server-설정-Git-Private Repo-사용)
+- [Config Server 설정](Config-Server-설정-Git-Private-Repo-사용)
 
 ## 📚 데이터 사전
 - [데이터베이스](테이블-명세서)
