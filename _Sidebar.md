@@ -26,6 +26,7 @@
 - [config-server 사용시 application-test.yml](config-server-사용시-application-test.yml)
 - [배포시 환경 변수 적용 방법](배포시-환경-변수-적용-방법)
 - [Jmeter 시나리오 테스트](Jmeter-시나리오-테스트)
+- [Resilience4j-도입](Resilience4j-도입)
 
 ## 📚 데이터 사전
 - [데이터베이스](테이블-명세서)
