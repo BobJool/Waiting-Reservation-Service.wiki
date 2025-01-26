@@ -41,7 +41,7 @@ Grafana에는 조건을 설정하여 알림을 보낼 수 있기 때문에
 
 ### Backoff
 
-[[/resources/images/Resilience4j-introduction-1.png]]
+[[/resources/images/20250126-Resilience4j-introduction-1.png]]
 
 그래서 일반적 방법은 재시도 간격을 지수(제곱)에 비례하여 점점 늘리는 `Exponential Backoff` 전략을 사용한다. [토스 증권에서도 이런 이슈를 해결](https://www.youtube.com/watch?v=UOWy6zdsD-c&ab_channel=%ED%86%A0%EC%8A%A4)하기 위해 이 전략을 사용했다.
 
@@ -53,13 +53,13 @@ Grafana에는 조건을 설정하여 알림을 보낼 수 있기 때문에
 
 [**Backoff 적용**]
 
-[[/resources/images/Resilience4j-introduction-2.png]]
+[[/resources/images/20250126-Resilience4j-introduction-2.png]]
 
 **Backoff 적용**
 
 [**Backoff + Jitter 적용**]
 
-[[/resources/images/Resilience4j-introduction-3.png]]
+[[/resources/images/20250126-Resilience4j-introduction-3.png]]
 
 **Backoff + Jitter 적용**
 
@@ -81,7 +81,7 @@ Grafana에는 조건을 설정하여 알림을 보낼 수 있기 때문에
     
     [**Count based**]
 
-[[/resources/images/Resilience4j-introduction-4.png]]
+[[/resources/images/20250126-Resilience4j-introduction-4.png]]
     
     **Count based**
     
@@ -89,7 +89,7 @@ Grafana에는 조건을 설정하여 알림을 보낼 수 있기 때문에
     
     [**Time-based**]
 
-[[/resources/images/Resilience4j-introduction-5.png]]
+[[/resources/images/20250126-Resilience4j-introduction-5.png]]
     
     **Time-based**
     
@@ -152,9 +152,9 @@ resilience4j:
 
 ### 정상적으로 통신이 가능할 때 → CLOSED
 
-[[/resources/images/Resilience4j-introduction-6.png]]
+[[/resources/images/20250126-Resilience4j-introduction-6.png]]
 
-[[/resources/images/Resilience4j-introduction-7.png]]
+[[/resources/images/20250126-Resilience4j-introduction-7.png]]
 
 ### 임계치 도달, 슬랙서버 이상 판단될 때 → OPEN
 
@@ -162,21 +162,21 @@ resilience4j:
 failureRateThreshold: 20                  # 실패 - 임계 값 퍼센트
 ```
 
-[[/resources/images/Resilience4j-introduction-8.png]]
+[[/resources/images/20250126-Resilience4j-introduction-8.png]]
 
-[[/resources/images/Resilience4j-introduction-9.png]]
+[[/resources/images/20250126-Resilience4j-introduction-9.png]]
 
 ### 서킷 OPEN시 Fallback 처리로 이메일 대체 발송
 
-[[/resources/images/Resilience4j-introduction-10.png]]
+[[/resources/images/20250126-Resilience4j-introduction-10.png]]
 
-[[/resources/images/Resilience4j-introduction-11.png]]
+[[/resources/images/20250126-Resilience4j-introduction-11.png]]
 
 ### HALF_OPEN 상태
 
-[[/resources/images/Resilience4j-introduction-12.png]]
+[[/resources/images/20250126-Resilience4j-introduction-12.png]]
 
-[[/resources/images/Resilience4j-introduction-13.png]]
+[[/resources/images/20250126-Resilience4j-introduction-13.png]]
 
 ### 복구 판단될 때 → CLOSED 전환
 
@@ -184,9 +184,9 @@ failureRateThreshold: 20                  # 실패 - 임계 값 퍼센트
 permittedNumberOfCallsInHalfOpenState: 3  # Half-open 상태에서 최대 호출 수
 ```
 
-[[/resources/images/Resilience4j-introduction-14.png]]
+[[/resources/images/20250126-Resilience4j-introduction-14.png]]
 
-[[/resources/images/Resilience4j-introduction-15.png]]
+[[/resources/images/20250126-Resilience4j-introduction-15.png]]
 
 ---
 
