@@ -26,10 +26,11 @@
 - [config-server 사용시 application-test.yml](config-server-사용시-application-test.yml)
 - [배포시 환경 변수 적용 방법](배포시-환경-변수-적용-방법)
 - [Jmeter 시나리오 테스트](Jmeter-시나리오-테스트)
-- [Resilience4j-도입](Resilience4j-도입)
+- [Resilience4j 도입](Resilience4j-도입)
 - [jwt 토큰 인증 과정](jwt-토큰-인증-과정)
 - [모니터링 yml & 도커컴포즈](모니터링-yml-with-도커컴포즈)
 - [알림 흐름도](알림-흐름도)
+- [MSA 환경에서 협업을 위해 우리가 약속한 것](MSA-환경에서-협업을-위해-우리가-약속한-것)
 
 ## 📚 데이터 사전
 - [데이터베이스](테이블-명세서)
