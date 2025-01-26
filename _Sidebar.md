@@ -20,6 +20,7 @@
 
 ## 🤝 Sharing
 - [Git Hub 앱 알림](GitHub-앱-알림)
+- [api와 implement 차이](api와-implementation-차이)
 
 ## 📚 데이터 사전
 - [데이터베이스](테이블-명세서)
