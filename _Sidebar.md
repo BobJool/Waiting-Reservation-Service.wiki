@@ -6,7 +6,6 @@
 - [API URI](URI)
 - [Git](Git-Convention) 
 - [커스텀 예외 클래스](Exception)
-- 권한 관리
 
 ## 🏗️ 시스템 아키텍처
 - [요구사항 명세서](요구사항-명세서)
@@ -14,9 +13,6 @@
 - [API 명세서](https://curious-chance-b88.notion.site/API-168133b141d680359ff2ecfb02c6e18f)
 - [시스템구조도](시스템-구조도)
 - [인프라 설계도](인프라-설계도)
-
-## ⚙️ 인프라 아키텍처
-
 
 ## 🤝 Sharing
 - [Git Hub 앱 알림](GitHub-앱-알림)
